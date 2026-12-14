@@ -14,3 +14,10 @@ int main()
 
     return 0;
 }
+
+
+output -
+Value of a = 10
+Address of a = 0x7ffd1234
+Value using pointer = 10
+Address using pointer = 0x7ffd1234
