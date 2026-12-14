@@ -19,3 +19,11 @@ int main()
 
     return 0;
 }
+
+output -
+Value of variable = 10
+Value using pointer = 10
+Value using double pointer = 10
+Address of variable = 0x7ffd1234
+Address stored in pointer = 0x7ffd1234
+Address stored in double pointer = 0x7ffd1230
