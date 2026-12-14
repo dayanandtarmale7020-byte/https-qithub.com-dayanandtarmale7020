@@ -24,3 +24,10 @@ int main()
 
     return 0;
 }
+
+
+output -
+Integer = 10
+Float = 5.50
+Character = A
+Size of union = 4 bytes
