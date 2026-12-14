@@ -15,3 +15,8 @@ int main()
 
     return 0;
 }
+
+
+output -
+Result = 20
+Result with brackets = 30
