@@ -35,3 +35,27 @@ int main()
 
     return 0;
 }
+
+
+output -
+Enter 3 integer elements:
+10 20 30
+Enter 3 float elements:
+1.5 2.5 3.5
+Enter 3 character elements:
+A B C
+
+Integer Array:
+Value = 10, Address = 0x1000
+Value = 20, Address = 0x1004
+Value = 30, Address = 0x1008
+
+Float Array:
+Value = 1.50, Address = 0x2000
+Value = 2.50, Address = 0x2004
+Value = 3.50, Address = 0x2008
+
+Character Array:
+Value = A, Address = 0x3000
+Value = B, Address = 0x3001
+Value = C, Address = 0x3002
