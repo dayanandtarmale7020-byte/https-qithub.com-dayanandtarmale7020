@@ -13,3 +13,8 @@ int main()
 
     return 0;
 }
+
+
+output -
+Enter radius: 5
+Area of circle = 78.50
