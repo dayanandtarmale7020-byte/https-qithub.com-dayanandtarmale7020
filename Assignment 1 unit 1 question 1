@@ -14,3 +14,9 @@ int main()
 
     return 0;
 }
+
+Output -
+Integer = 10
+Float = 5.5
+Character = A
+Double = 12.345600
